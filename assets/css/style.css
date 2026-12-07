@@ -535,23 +535,33 @@ p {
         align-items: center;
     }
 
-    #imgProjectDetail{
-      width: 100%;
-       flex-wrap: wrap;
-    }
-
-    .imgPD{
-      width: 100%;
-      height: auto;
-      gap: 0.5em;
-    }
-
-    #inicio{
-      width: 100%;
-       flex-wrap: wrap;
-    }
-    main section {
+    main section,
+    .wsetenta,
+    .wtreinta,
+    #video,
+    #video .wcien {
         width: 100%;
-        flex-wrap: wrap;
+        max-width: 100%;
+    }
+    #inicio .flex {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+    /* Evita que el botón se corte o se superponga */
+    .botonNegro {
+        display: inline-block;
+    }
+
+    /* Imágenes de abajo una debajo de la otra al 100% */
+    #imgProjectDetail {
+        width: 100%;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .imgPD {
+        width: 100%;
+        height: auto;
     }
 }
