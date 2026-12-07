@@ -499,7 +499,7 @@ p {
     }
 
     .indexGalleryR,
-    .wimagen4 {
+    .wimagen4, #inicio img, .imgPD  {
         width: 100%;
         height: auto;
     }
@@ -556,11 +556,7 @@ p {
         gap: 1em;
     }
 
-    #inicio img, .imgPD  {
-        width: 100%;
-        height: auto;
-    }
-    
+
 header,main{
   padding-left: 1em;
         padding-right: 1em;
