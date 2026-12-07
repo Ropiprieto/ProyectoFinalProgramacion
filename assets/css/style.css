@@ -504,7 +504,6 @@ p {
         height: auto;
     }
 
-    /* Ajusta un poco el texto sobre la foto para pantallas chicas */
     .indexGalleryA {
         bottom: 1.5em;
         left: 1.5em;
@@ -514,10 +513,10 @@ p {
         font-size: 1.5em;
     }
 
-    /* 2. Arregla el header y footer para que no achiquen la pantalla */
+   
     header {
         flex-direction: column;
-        gap: 1.5em; /* Saca el gap de 35em */
+        gap: 1.5em; 
     }
 
     header nav ul.gap {
@@ -527,12 +526,21 @@ p {
     }
 
     footer {
-        padding: 3em 1em; /* Saca el padding de 13em */
+        padding: 3em 1em; 
     }
 
     footer .flex {
         flex-direction: column;
         gap: 1.5em;
         align-items: center;
+    }
+
+    #imgProjectDetail{
+      width: 100%;
+      flex-wrap: wrap;
+    }
+
+    .imgPD{
+      width: 100%;
     }
 }
