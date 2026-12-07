@@ -491,10 +491,51 @@ p {
 }
 
 @media (max-width: 768px) {
-    
-#inicio{
-  flex-wrap: wrap;
+  
+main section {
+        width: 100%;
+    }
 
-}
+    #imgGaleria {
+        grid-template-columns: 1fr; /* Pasa de 2 columnas a 1 */
+        width: 100%;
+    }
 
+    .indexGalleryR,
+    .wimagen4 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Ajusta un poco el texto sobre la foto para pantallas chicas */
+    .indexGalleryA {
+        bottom: 1.5em;
+        left: 1.5em;
+    }
+
+    .indexGalleryA h3 {
+        font-size: 1.5em;
+    }
+
+    /* 2. Arregla el header y footer para que no achiquen la pantalla */
+    header {
+        flex-direction: column;
+        gap: 1.5em; /* Saca el gap de 35em */
+    }
+
+    header nav ul.gap {
+        gap: 1em;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    footer {
+        padding: 3em 1em; /* Saca el padding de 13em */
+    }
+
+    footer .flex {
+        flex-direction: column;
+        gap: 1.5em;
+        align-items: center;
+    }
 }
