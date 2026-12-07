@@ -520,7 +520,7 @@ p {
     }
 
     header nav ul.gap {
-        gap: 0.8em;
+        gap: 0.5em;
         flex-wrap: wrap;
         justify-content: center;
     }
