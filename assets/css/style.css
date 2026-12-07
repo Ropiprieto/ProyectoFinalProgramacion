@@ -514,10 +514,7 @@ p {
     }
 
    
-    header {
-        flex-direction: column;
-        gap: 1.5em; 
-    }
+   
 
     header nav ul.gap {
         gap: 1em;
