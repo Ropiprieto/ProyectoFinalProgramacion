@@ -487,97 +487,14 @@ p {
 }
 
 @media (max-width: 1024px) {
-    /* Ejemplo con tus clases: */
-    .wsetenta {
-        width: 90%; /* Que ocupe más ancho en tablet */
-    }
-
-    .wimagen5 {
-        width: 48%; /* Por ejemplo, 2 imágenes por fila en vez de 3 */
-    }
+ 
 }
 
 @media (max-width: 768px) {
-    /* Apilar elementos que antes estaban uno al lado del otro */
-    .flex {
-        flex-direction: column;
-        align-items: center;
-    }
+    
+#inicio{
+  flex-wrap: wrap;
 
-    .wsetenta,
-    .wtreinta,
-    .wimagen5 {
-        width: 95%; /* Que todo ocupe casi todo el ancho de la pantalla */
-    }
-    #inicio {
-        width: 90%;
-        margin: 0 auto;
-    }
+}
 
-    #inicio .flex {
-        flex-direction: column; /* Pone el texto arriba y la imagen abajo */
-        gap: 30px;              /* Separa el botón de la imagen */
-    }
-
-    #inicio .wtreinta {
-        width: 100%; /* El bloque de texto ocupa todo el ancho */
-    }
-
-    #inicio img {
-        width: 100%;  /* La imagen se adapta al ancho del celular sin desbordarse */
-        height: auto; /* Mantiene la proporción original */
-    }
-    body {
-        overflow-x: hidden;
-    }
-
-    /* 2. Acomoda el header y saca el margen izquierdo que desborda */
-    header {
-        flex-direction: column;
-        align-items: center;
-        padding: 15px 0;
-    }
-
-    .margenIzqPD {
-        margin-left: 0 !important;
-    }
-
-    header nav ul {
-        flex-direction: column;
-        align-items: center;
-        padding: 0;
-        gap: 12px;
-    }
-
-    /* 3. Arregla el ancho del texto y el botón en #inicio */
-    #inicio,
-    .wsetenta {
-        width: 90% !important;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    #inicio .flex {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    #inicio .wtreinta,
-    .wtreinta {
-        width: 100% !important;
-    }
-
-    .botonNegro {
-        display: inline-block;
-        white-space: nowrap; /* Evita que "About us" se parta en 2 renglones */
-    }
-
-    /* 4. Imágenes y footer al 100% del ancho */
-    #inicio img,
-    .wimagen5,
-    .wcien,
-    footer {
-        width: 100% !important;
-        height: auto;
-    }
 }
