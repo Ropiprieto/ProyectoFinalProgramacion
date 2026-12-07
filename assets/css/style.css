@@ -555,7 +555,7 @@ p {
         gap: 1em;
     }
 
-    .imgPD {
+    #inicio img, .imgPD  {
         width: 100%;
         height: auto;
     }
