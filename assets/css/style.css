@@ -561,7 +561,8 @@ p {
         height: auto;
     }
     
-    *{
-      margin: 5%, 5%;
-    }
+header,main{
+  margin-left: 5%;
+  margin-right: 5%;
+}
 }
