@@ -527,4 +527,57 @@ p {
         width: 100%;  /* La imagen se adapta al ancho del celular sin desbordarse */
         height: auto; /* Mantiene la proporción original */
     }
+    body {
+        overflow-x: hidden;
+    }
+
+    /* 2. Acomoda el header y saca el margen izquierdo que desborda */
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    .margenIzqPD {
+        margin-left: 0 !important;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        gap: 12px;
+    }
+
+    /* 3. Arregla el ancho del texto y el botón en #inicio */
+    #inicio,
+    .wsetenta {
+        width: 90% !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #inicio .flex {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #inicio .wtreinta,
+    .wtreinta {
+        width: 100% !important;
+    }
+
+    .botonNegro {
+        display: inline-block;
+        white-space: nowrap; /* Evita que "About us" se parta en 2 renglones */
+    }
+
+    /* 4. Imágenes y footer al 100% del ancho */
+    #inicio img,
+    .wimagen5,
+    .wcien,
+    footer {
+        width: 100% !important;
+        height: auto;
+    }
 }
