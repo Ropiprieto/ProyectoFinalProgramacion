@@ -542,5 +542,7 @@ p {
 
     .imgPD{
       width: 100%;
+      height: auto;
+      gap: 0.5em;
     }
 }
