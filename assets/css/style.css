@@ -542,7 +542,7 @@ p {
     #video .wcien {
         width: 100%;
         max-width: 100%;
-        margin: 1%;
+    
     }
     #inicio .flex {
         flex-direction: column;
@@ -559,5 +559,9 @@ p {
     #inicio img, .imgPD  {
         width: 100%;
         height: auto;
+    }
+    
+    *{
+      margin: 5%, 5%;
     }
 }
