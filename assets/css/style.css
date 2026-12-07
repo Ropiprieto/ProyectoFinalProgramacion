@@ -509,11 +509,6 @@ p {
     .wimagen5 {
         width: 95%; /* Que todo ocupe casi todo el ancho de la pantalla */
     }
-
-    header nav ul {
-        flex-direction: column; /* Menú vertical */
-        gap: 10px;
-    }
     #inicio {
         width: 90%;
         margin: 0 auto;
