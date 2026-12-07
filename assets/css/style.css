@@ -486,3 +486,50 @@ p {
   font-style: italic;
 }
 
+@media (max-width: 1024px) {
+    /* Ejemplo con tus clases: */
+    .wsetenta {
+        width: 90%; /* Que ocupe más ancho en tablet */
+    }
+
+    .wimagen5 {
+        width: 48%; /* Por ejemplo, 2 imágenes por fila en vez de 3 */
+    }
+}
+
+@media (max-width: 768px) {
+    /* Apilar elementos que antes estaban uno al lado del otro */
+    .flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .wsetenta,
+    .wtreinta,
+    .wimagen5 {
+        width: 95%; /* Que todo ocupe casi todo el ancho de la pantalla */
+    }
+
+    header nav ul {
+        flex-direction: column; /* Menú vertical */
+        gap: 10px;
+    }
+    #inicio {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    #inicio .flex {
+        flex-direction: column; /* Pone el texto arriba y la imagen abajo */
+        gap: 30px;              /* Separa el botón de la imagen */
+    }
+
+    #inicio .wtreinta {
+        width: 100%; /* El bloque de texto ocupa todo el ancho */
+    }
+
+    #inicio img {
+        width: 100%;  /* La imagen se adapta al ancho del celular sin desbordarse */
+        height: auto; /* Mantiene la proporción original */
+    }
+}

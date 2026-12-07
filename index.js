@@ -1,3 +1,40 @@
+const contenidoPd = [
+    { imagenPD: "./assets/img/img59.jpg", },
+    { imagenPD: "./assets/img/img60.jpg", },
+    { imagenPD: "./assets/img/img61.jpg", },
+    { imagenPD: "./assets/img/img62.jpg", },
+    { imagenPD: "./assets/img/img63.jpg", },
+    { imagenPD: "./assets/img/img64.jpg", },
+    ];   
+    
+    let imgPD = document.querySelectorAll('.imgPD')
+
+    for (let i = 0; i < imgPD.length; i++) {
+    
+    let img = imgPD[i]
+    
+        img.src = contenidoPd[i].imagenPD
+    } 
+
+    const contenidoImgUs = [
+    { imagenUs: "./assets/img/img30.jpg", },
+    { imagenUs: "./assets/img/img31.jpg", },
+    { imagenUs: "./assets/img/img32.jpg", },
+    { imagenUs: "./assets/img/img33.jpg", },
+    { imagenUs: "./assets/img/img34.jpg", },
+  
+    ];   
+    
+    let imgAboutUs = document.querySelectorAll('.imgUs')
+
+    for (let i = 0; i < imgAboutUs.length; i++) {
+    
+    let img = imgAboutUs[i]
+    
+        img.src = contenidoImgUs[i].imagenUs
+    } 
+
+
 const contenidoSlider = [
       { back: "url('./assets/img/img70.jpg')", title: 'primer slider' },
       { back: "url('./assets/img/img71.jpg')", title: 'segundo slider' },
@@ -121,20 +158,6 @@ const contenidoImgCircular = [
         });
     } 
 
-    const contenidoImgUs = [
-    { imagenUs: "./assets/img/img30.jpg", },
-    { imagenUs: "./assets/img/img31.jpg", },
-    { imagenUs: "./assets/img/img32.jpg", },
-    { imagenUs: "./assets/img/img33.jpg", },
-    { imagenUs: "./assets/img/img34.jpg", },
-  
-    ];   
     
-    let imgAboutUs = document.querySelectorAll('.imgUs')
 
-    for (let i = 0; i < imgAboutUs.length; i++) {
     
-    let img = imgAboutUs[i]
-    
-        img.src = contenidoImgUs[i].imagenUs
-    } 
