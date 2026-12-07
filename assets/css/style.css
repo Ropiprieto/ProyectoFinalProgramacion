@@ -548,12 +548,7 @@ p {
         gap: 2em;
     }
 
-    /* Evita que el botón se corte o se superponga */
-    .botonNegro {
-        display: inline-block;
-    }
 
-    /* Imágenes de abajo una debajo de la otra al 100% */
     #imgProjectDetail {
         width: 100%;
         flex-direction: column;
