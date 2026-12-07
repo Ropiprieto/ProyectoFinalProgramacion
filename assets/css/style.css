@@ -562,7 +562,7 @@ p {
     }
     
 header,main{
-  margin-left: 5%;
-  margin-right: 5%;
+  padding-left: 1em;
+        padding-right: 1em;
 }
 }
