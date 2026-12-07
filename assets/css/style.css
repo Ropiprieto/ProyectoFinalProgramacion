@@ -537,13 +537,17 @@ p {
 
     #imgProjectDetail{
       width: 100%;
-      
+       flex-wrap: wrap;
     }
 
     .imgPD{
-      flex-wrap: wrap;
       width: 100%;
       height: auto;
       gap: 0.5em;
+    }
+
+    #inicio{
+      width: 100%;
+       flex-wrap: wrap;
     }
 }
