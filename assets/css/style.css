@@ -486,10 +486,6 @@ p {
   font-style: italic;
 }
 
-@media (max-width: 1024px) {
- 
-}
-
 @media (max-width: 768px) {
   
 
@@ -519,7 +515,7 @@ p {
         gap: 1.5em; 
     }
 
-    header nav ul.gap {
+    header nav ul {
         gap: 0.5em;
         flex-wrap: wrap;
         justify-content: center;
@@ -527,13 +523,12 @@ p {
 
     footer {
         padding: 3em 1em; 
-    }
-
-    footer .flex {
-        flex-direction: column;
+         flex-direction: column;
         gap: 1.5em;
         align-items: center;
     }
+
+    
 
     main section,
     .wsetenta,
