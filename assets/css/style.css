@@ -515,7 +515,7 @@ p {
         gap: 1.5em; 
     }
 
-    header nav ul {
+    header, nav, ul.gap {
         gap: 0.5em;
         flex-wrap: wrap;
         justify-content: center;
@@ -523,18 +523,15 @@ p {
 
     footer {
         padding: 3em 1em; 
-         flex-direction: column;
+    }
+
+    footer .flex {
+        flex-direction: column;
         gap: 1.5em;
         align-items: center;
     }
 
-    
-
-    main section,
-    .wsetenta,
-    .wtreinta,
-    #video,
-    #video .wcien {
+    main section, .wsetenta, .wtreinta, #video{
         width: 100%;
         max-width: 100%;
     
