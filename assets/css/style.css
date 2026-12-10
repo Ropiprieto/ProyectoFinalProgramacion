@@ -490,12 +490,11 @@ p {
   
 
     #imgGaleria {
-        grid-template-columns: 1fr; /* Pasa de 2 columnas a 1 */
+        grid-template-columns: 1fr;
         width: 100%;
     }
 
-    .indexGalleryR,
-    .wimagen4, #inicio img, .imgPD  {
+    .indexGalleryR, .wimagen4, #inicio img, .imgPD  {
         width: 100%;
         height: auto;
     }
@@ -509,13 +508,12 @@ p {
         font-size: 1.5em;
     }
 
-   
     header {
         flex-direction: column;
         gap: 1.5em; 
     }
 
-    header, nav, ul.gap {
+    header, nav, ul {
         gap: 0.5em;
         flex-wrap: wrap;
         justify-content: center;
